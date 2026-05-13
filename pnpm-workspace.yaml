@@ -1,0 +1,13 @@
+catalogMode: manual
+engineStrict: true
+saveExact: true
+minimumReleaseAge: 7200
+
+onlyBuiltDependencies:
+  - '@swc/core'
+  - esbuild
+  - lefthook
+  - oxc-resolver
+  - oxlint
+  - playwright
+  - rolldown
